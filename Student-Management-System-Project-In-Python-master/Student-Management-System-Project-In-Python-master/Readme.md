@@ -1,17 +1,1 @@
-#Student Management System Project in Python
-
-
-###video Demo - https://youtu.be/YkNt03BJVBU
-
-***** IF YOU FIND ANY ERRORS OR ANY PROBLEMS RELATED THIS PROGRAM, FEEL FREE TO CONTACT US *****  
-
-
-***** LEAVE A COMMENT IF YOU LOVED OUR WORK *****
-
-
-***** FOR MORE PROJECTS :- https://projectworlds.in/ *****
-
-
-
-
-THANK YOU FOR DOWNLOADING :) 
+A simple and efficient Student Management System built in Python, designed to store and organize student information, streamline record updates, and provide quick access to essential academic details through a clean database-driven workflow. 
